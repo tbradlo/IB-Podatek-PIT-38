@@ -12,3 +12,4 @@ uruchomienie np. z Intellij:
 
 Nie daje zadnej gwarancji na poprawnosc wyliczen, uzywasz na wlasna odpowiedzialnosc.
 
+Pomoglem? postaw kawe ;) https://buycoffee.to/ib-podatek-pit-38
